@@ -1,2 +1,1 @@
-Welcome to the FI.GDSC.ANOVA wiki!
-test
+FI.GDSC.ANOVA
