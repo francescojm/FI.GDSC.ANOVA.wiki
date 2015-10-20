@@ -1,7 +1,5 @@
-# Global variables
+### GDSCANOVA_SETTINGS
 
-## GDSCANOVA_SETTINGS
+### IC50s
 
-## IC50s
-
-## InputFeatures
+### InputFeatures
